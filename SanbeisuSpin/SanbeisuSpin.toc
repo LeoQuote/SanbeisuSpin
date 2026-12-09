@@ -1,0 +1,23 @@
+## Interface: 120107, 120100, 120001
+## Title: SanbeisuSpin
+## Notes: 跳起来在空中转体，落地时像跳水一样给出分数与品级，头顶飘字。
+## Author: SanbeisuSpin
+## Version: 1.0.0
+## SavedVariables: SanbeisuSpinDB
+
+# 多语言（必须先加载：后面所有文案都从这里取）
+Locales.lua
+Locales_enUS.lua
+
+# 骨架与配置
+Core.lua
+
+# 纯逻辑（不碰 WoW API，可离线跑测试）
+Tracker.lua
+Grader.lua
+Wording.lua
+
+# 运行时（读游戏状态、画界面）
+Sensor.lua
+Display.lua
+Diagnostics.lua
