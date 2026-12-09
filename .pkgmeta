@@ -1,0 +1,9 @@
+package-as: SanbeisuSpin
+
+move-folders:
+  SanbeisuSpin/SanbeisuSpin: SanbeisuSpin
+
+ignore:
+  - tests
+  - README.md
+  - logo.png
